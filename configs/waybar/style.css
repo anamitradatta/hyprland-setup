@@ -175,6 +175,11 @@ button:hover {
     letter-spacing: 0.5px;
 }
 
+#pulseaudio {
+    padding: 0;
+    min-width: 80px;
+}
+
 /* ── launcher pills ──────────────────────────────────────── */
 #custom-chrome {
     padding: 2px 12px;
